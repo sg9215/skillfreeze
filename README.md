@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="SkillFreeze" width="880">
+</p>
+
 # SkillFreeze
 
 **Freeze your agent's skills library. Detect - and actually understand - any drift.**
@@ -5,6 +9,12 @@
 A zero-dependency integrity baseline and drift analyst for installed AI agent
 skills (the `SKILL.md` directories used by Claude Code, Codex CLI, Gemini CLI,
 Cursor, OpenClaw and compatible agents).
+
+[![CI](https://github.com/sg9215/skillfreeze/actions/workflows/ci.yml/badge.svg)](https://github.com/sg9215/skillfreeze/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)](https://www.python.org)
+[![Dependencies](https://img.shields.io/badge/dependencies-zero-success)](#design-principles)
+[![Finding codes](https://img.shields.io/badge/finding_codes-18-red)](skillfreeze.py)
 
 ```text
 $ python3 skillfreeze.py check --root ~/.claude/skills
