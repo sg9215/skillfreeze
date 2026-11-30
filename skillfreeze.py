@@ -15,7 +15,7 @@ Subcommands:
   update   Re-baseline the library (explicit, human-initiated action).
 
 Security properties:
-  - Zero dependencies; Python 3.9+ standard library only.
+  - Zero dependencies; Python 3.10+ standard library only.
   - `check` never writes anywhere unless --report DIR is given.
   - No network access, no subprocesses, no eval/exec, no shell.
   - Symlinks are never followed or hashed; they are reported instead.

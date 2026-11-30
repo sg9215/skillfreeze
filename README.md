@@ -85,7 +85,7 @@ with the exit code wired for CI.
 
 ## Design principles
 
-- **Zero dependencies.** Pure Python 3.9+ standard library. No venv, no wheels,
+- **Zero dependencies.** Pure Python 3.10+ standard library. No venv, no wheels,
   no supply chain to trust before you can check trust. One readable file
   (`skillfreeze.py`).
 - **Read-only by default.** `check` never writes anything (unless you pass
@@ -109,7 +109,7 @@ with the exit code wired for CI.
 ## Installation
 
 No install. Copy `skillfreeze.py` (or clone the repo) and run it with any
-Python 3.9+.
+Python 3.10+.
 
 ```bash
 git clone https://github.com/sg9215/skillfreeze.git
@@ -233,7 +233,7 @@ files, and read-only verification of `check`.
 python3 -m unittest discover -s tests -v
 ```
 
-CI runs the suite on Python 3.9-3.13
+CI runs the suite on Python 3.10-3.13
 ([.github/workflows/ci.yml](.github/workflows/ci.yml)).
 
 ## Known limitations

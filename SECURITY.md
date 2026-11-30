@@ -6,7 +6,7 @@ treat everything it reads as untrusted data.
 
 ## Security properties (by design, and covered by the test suite)
 
-- Zero dependencies; Python 3.9+ standard library only.
+- Zero dependencies; Python 3.10+ standard library only.
 - `check` is read-only: it writes nothing unless `--report DIR` is passed.
 - No network access, no subprocesses, no `eval`/`exec`, no shell.
 - Symlinks are never followed or hashed; they are reported.

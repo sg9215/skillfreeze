@@ -27,7 +27,7 @@ and this project adheres to
   eval/exec, symlink never followed, manifest treated as untrusted input
   with strict validation, resource bounds enforced fail-closed.
 - 61 tests (core workflows, adversarial/security, report layer) and CI on
-  Python 3.9-3.13.
+  Python 3.10-3.13 (Python 3.9 reached end of life in October 2025 and is no longer installable on current GitHub runners).
 - Hardening from an independent adversarial review, each covered by a
   regression test in `tests/test_regressions.py`:
   - `.git`-named and non-active `.skillfreeze` directories are no longer a

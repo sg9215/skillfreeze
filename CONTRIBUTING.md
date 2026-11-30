@@ -4,7 +4,7 @@ Small, reviewable, tested changes.
 
 Rules of the project (the test suite enforces the important ones):
 
-1. **Zero dependencies.** Python 3.9+ standard library only. If a change
+1. **Zero dependencies.** Python 3.10+ standard library only. If a change
    needs an import outside the stdlib, it belongs in a different project.
 2. **Fail closed.** Any state the tool cannot verify completely must end in
    a finding the user sees and a non-zero exit, never a silent pass.
